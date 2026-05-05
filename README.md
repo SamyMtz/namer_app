@@ -1,16 +1,33 @@
-# namer_app
+# Namer App
 
-A new Flutter project.
+A Flutter project created as a practice following a [tutorial](https://codelabs.developers.google.com/codelabs/flutter-codelab-first).
+
+## What is its function? 
+
+This application generates random names using two words in english, letting the user save their favorite words by clicking the "Like" button.
+
+## Structure
+
+The application has two pages: "Home" and "Favorites".
+
+### Home
+
+Here you can find the generator of names.
+
+- Click "Like" to save the current word in your favorites list.
+- Click "Next" to generate another word.
+
+![Screenshot of the "Home" page in landscape mode](screenshots/flutter_01.png)
+
+### Favorites
+
+Here you can find the list of the names you gave like to.
+
+![Screenshot of the "Favorites" page in landscape mode](screenshots/flutter_02.png)
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+To run this project use the following command: `flutter run lib/main.dart`.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# Resources
+- https://codelabs.developers.google.com/codelabs/flutter-codelab-first
