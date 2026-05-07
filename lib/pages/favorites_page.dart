@@ -8,22 +8,22 @@ class FavoritesPage extends StatelessWidget {
     var appState = context.watch<MyAppState>();
 
     if (appState.favorites.isEmpty) {
-      return Center(
-        child: Text('Sin favoritos'),
-      );
+      return Center(child: Text('No favorites yet.'));
     }
 
     return ListView(
       children: [
         Padding(
           padding: const EdgeInsets.all(20),
-          child: Text('Tienes '
-              '${appState.favorites.length} favoritos:'),
+          child: Text(
+            'You have ${appState.favorites.length} '
+            'favorite${appState.favorites.length > 1 ? 's' : ''}:',
+          ),
         ),
         for (var pair in appState.favorites)
           ListTile(
             leading: Icon(Icons.favorite),
-            title: Text(pair.asLowerCase),
+            title: Text(pair.asPascalCase),
           ),
       ],
     );
